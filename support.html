@@ -195,6 +195,12 @@
       border: 1px solid var(--border-strong);
     }
     .btn-secondary:hover { border-color: var(--accent); }
+    .btn-bmc {
+      background: #ffdd00;
+      color: #0d0c22;
+      box-shadow: 0 8px 20px rgba(255, 221, 0, 0.22);
+    }
+    .btn-bmc:hover { opacity: 0.94; }
 
     .list {
       list-style: none;
@@ -296,13 +302,19 @@
     <section class="card">
       <h2>Supporting Ongoing Development</h2>
       <p>
-        CVE Tracker is free to use. Ways you can help keep the project going:
+        CVE Tracker is free to use and built in my spare time. If you find it useful, you can support ongoing development or help keep the project going:
       </p>
       <ul class="list">
+        <li><span class="bullet">☕</span><span>Support development directly via <a href="https://buymeacoffee.com/yanio.dev" target="_blank" rel="noopener noreferrer">buymeacoffee.com/yanio.dev</a>.</span></li>
         <li><span class="bullet">★</span><span>Leave an honest review on <a href="https://play.google.com/store/apps/details?id=com.cvetracker.yanio" target="_blank" rel="noopener noreferrer">Google Play</a> to help other practitioners find the app.</span></li>
         <li><span class="bullet">✦</span><span>Share feedback or report broken feeds via <a href="mailto:yanio.dev@gmail.com">yanio.dev@gmail.com</a>.</span></li>
       </ul>
-      <!-- Optional: add your GitHub Sponsors / Ko-fi / Buy Me a Coffee button here if desired -->
+      <div class="btn-row">
+        <a class="btn btn-bmc" href="https://buymeacoffee.com/yanio.dev" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          Buy Me a Coffee
+        </a>
+      </div>
     </section>
   </main>
 
