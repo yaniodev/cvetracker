@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — CVE Tracker</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+      color: #12181d;
+      background: #f5f7fa;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e3e9ee; background: #0d1217; }
+      .card { background: #131a21; border-color: #2e3a44; }
+      a { color: #6cd3f5; }
+      code { background: #1e2933; }
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #d5dfe6;
+      border-radius: 16px;
+      padding: 2rem;
+    }
+    h1 { margin-top: 0; font-size: 1.85rem; }
+    h2 { margin-top: 1.75rem; font-size: 1.15rem; color: #0a5c75; }
+    @media (prefers-color-scheme: dark) { h2 { color: #6cd3f5; } }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+      padding: 0.15em 0.35em;
+      border-radius: 6px;
+      background: #eaf0f5;
+    }
+    .meta { opacity: 0.75; font-size: 0.92rem; margin-bottom: 1.5rem; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Privacy Policy — CVE Tracker</h1>
+    <p class="meta">Effective Date: December 24, 2026 · Package: <code>com.cvetracker.yanio</code></p>
+
+    <h2>1. Overview</h2>
+    <p>CVE Tracker is a privacy-first cybersecurity advisory reader. The app fetches publicly available vulnerability feeds directly onto your device. <strong>We do not operate a backend server, do not require user accounts, and do not collect, transmit, sell, or share personal data.</strong></p>
+
+    <h2>2. Local On-Device Storage</h2>
+    <p>All app state—including cached advisories, tech-stack watchlists, custom HTTPS feed URLs, bookmarks, triage statuses, triage notes, and sync preferences—is stored solely on your device in local storage. You can export your watchlists and custom feeds to a JSON file under your control, or delete all local data at any time by clearing app storage or uninstalling the app.</p>
+
+    <h2>3. Direct Network Requests to Public Sources</h2>
+    <p>CVE Tracker connects directly over HTTPS from your device to public advisory endpoints:</p>
+    <ul>
+      <li>CISA KEV Catalog &amp; CISA ICS Medical Advisories (<code>cisa.gov</code> and official GitHub mirror <code>raw.githubusercontent.com/cisagov/kev-data</code>)</li>
+      <li>UK NCSC RSS Feeds (<code>ncsc.gov.uk</code>)</li>
+      <li>NHS Digital Cyber Alerts Feed (<code>digital.nhs.uk</code>)</li>
+      <li>NIST NVD API v2 (<code>services.nvd.nist.gov</code>) for on-demand CVSS details</li>
+      <li>FIRST EPSS API (<code>api.first.org</code>) for on-demand EPSS scores</li>
+      <li>Any additional HTTPS RSS/Atom feed URLs you manually add in Settings</li>
+    </ul>
+    <p>No watchlists, bookmarks, triage notes, or personal identifiers are ever transmitted to these services.</p>
+
+    <h2>4. No Ads, Analytics, or Tracking</h2>
+    <p>CVE Tracker contains no advertising SDKs, no analytics SDKs, and no third-party tracking libraries.</p>
+
+    <h2>5. Permissions</h2>
+    <ul>
+      <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Fetch public vulnerability feeds and enforce optional Wi-Fi-only background syncing.</li>
+      <li><code>POST_NOTIFICATIONS</code> (optional, Android 13+): Deliver local heads-up notifications when background sync finds new matching CVEs.</li>
+    </ul>
+
+    <h2>6. Non-Government Affiliation</h2>
+    <p>CVE Tracker is an independent application and is not affiliated with, endorsed by, or representing CISA, the UK NCSC, NHS Digital / NHS England, NIST, or any government entity.</p>
+
+    <h2>7. Contact</h2>
+    <p>For privacy inquiries, contact: <a href="mailto:yanio.dev@gmail.com"><strong>yanio.dev@gmail.com</strong></a></p>
+  </main>
+</body>
+</html>
