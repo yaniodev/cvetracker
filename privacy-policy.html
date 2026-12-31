@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — CVE Tracker</title>
+  <meta name="description" content="Privacy policy for CVE Tracker (com.cvetracker.yanio). Zero accounts, zero backend servers, zero tracking, and 100% on-device storage." />
+  <meta name="theme-color" content="#0A5C75" />
+  <link rel="icon" type="image/png" href="assets/app-icon-512x512.png" />
+
+  <style>
+    :root {
+      --bg: #081118;
+      --bg-card: #111f2b;
+      --code-bg: #182a38;
+      --border: rgba(108, 211, 245, 0.16);
+      --border-strong: rgba(108, 211, 245, 0.36);
+      --text: #e8f1f6;
+      --text-muted: #99b2c2;
+      --accent: #6cd3f5;
+      --accent-ink: #032633;
+      --radius-lg: 20px;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f8fb;
+        --bg-card: #ffffff;
+        --code-bg: #eaf1f6;
+        --border: rgba(10, 92, 117, 0.14);
+        --border-strong: rgba(10, 92, 117, 0.32);
+        --text: #101b24;
+        --text-muted: #4b6170;
+        --accent: #0a5c75;
+        --accent-ink: #ffffff;
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 0.15em 0.4em;
+      border-radius: 6px;
+      background: var(--code-bg);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* Navigation */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 68px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 1.12rem;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+    }
+    .brand:hover { text-decoration: none; }
+    .brand img {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      font-weight: 600;
+    }
+    .nav-links a:hover,
+    .nav-links a[aria-current="page"] {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .nav-cta {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--accent-ink) !important;
+      font-weight: 700 !important;
+    }
+
+    /* Content Card */
+    .doc-wrap {
+      max-width: 820px;
+      margin: 42px auto 64px;
+      padding: 0 22px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+    }
+    h1 {
+      font-size: clamp(1.65rem, 3vw, 2.15rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .meta {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 8px;
+      font-size: 1.12rem;
+      font-weight: 750;
+      color: var(--accent);
+    }
+    p { margin-bottom: 12px; color: var(--text); }
+    ul {
+      margin: 8px 0 14px 20px;
+      display: grid;
+      gap: 8px;
+    }
+    li { color: var(--text); }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0 48px;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .footer-links a { color: var(--text); font-weight: 600; }
+
+    @media (max-width: 720px) {
+      .card { padding: 24px 20px; }
+      .nav-links a:not(.nav-cta) { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/app-icon-512x512.png" alt="CVE Tracker icon" />
+        <span>CVE Tracker</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#screenshots">Screenshots</a>
+        <a href="privacy-policy.html" aria-current="page">Privacy Policy</a>
+        <a href="support.html">Project Info</a>
+        <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.cvetracker.yanio" target="_blank" rel="noopener noreferrer">Google Play</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc-wrap">
+    <article class="card">
+      <h1>Privacy Policy — CVE Tracker</h1>
+      <p class="meta">Effective Date: December 31, 2026 · Package: <code>com.cvetracker.yanio</code></p>
+
+      <h2>1. Overview</h2>
+      <p>CVE Tracker is a privacy-first cybersecurity advisory reader. The app fetches publicly available vulnerability feeds directly onto your device. <strong>We do not operate a backend server, do not require user accounts, and do not collect, transmit, sell, or share personal data.</strong></p>
+
+      <h2>2. Local On-Device Storage</h2>
+      <p>All app state—including cached advisories, tech-stack watchlists, custom HTTPS feed URLs, bookmarks, triage statuses, triage notes, and sync preferences—is stored solely on your device in local storage. You can export your watchlists and custom feeds to a JSON file under your control, or delete all local data at any time by clearing app storage or uninstalling the app.</p>
+
+      <h2>3. Direct Network Requests to Public Sources</h2>
+      <p>CVE Tracker connects directly over HTTPS from your device to public advisory endpoints:</p>
+      <ul>
+        <li>CISA KEV Catalog &amp; CISA ICS Medical Advisories (<code>cisa.gov</code> and official GitHub mirror <code>raw.githubusercontent.com/cisagov/kev-data</code>)</li>
+        <li>UK NCSC RSS Feeds (<code>ncsc.gov.uk</code>)</li>
+        <li>NHS Digital Cyber Alerts Feed (<code>digital.nhs.uk</code>)</li>
+        <li>NIST NVD API v2 (<code>services.nvd.nist.gov</code>) for on-demand CVSS details</li>
+        <li>FIRST EPSS API (<code>api.first.org</code>) for on-demand EPSS scores</li>
+        <li>Any additional HTTPS RSS/Atom feed URLs you manually add in Settings</li>
+      </ul>
+      <p>No watchlists, bookmarks, triage notes, or personal identifiers are ever transmitted to these services.</p>
+
+      <h2>4. External Links</h2>
+      <p>When you tap an advisory reference, the Privacy Policy link, or the project page link in the About screen, CVE Tracker opens the URL in your device's external web browser outside the app. Any external websites you visit are governed by their own privacy policies.</p>
+
+      <h2>5. No Ads, Analytics, or Tracking</h2>
+      <p>CVE Tracker contains no advertising SDKs, no analytics SDKs, and no third-party tracking libraries.</p>
+
+      <h2>6. Permissions</h2>
+      <ul>
+        <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Fetch public vulnerability feeds and enforce optional Wi-Fi-only background syncing.</li>
+        <li><code>POST_NOTIFICATIONS</code> (optional, Android 13+): Deliver local heads-up notifications when background sync finds new matching CVEs.</li>
+      </ul>
+
+      <h2>7. Non-Government Affiliation</h2>
+      <p>CVE Tracker is an independent application and is not affiliated with, endorsed by, or representing CISA, the UK NCSC, NHS Digital / NHS England, NIST, or any government entity.</p>
+
+      <h2>8. Contact</h2>
+      <p>For privacy inquiries, contact: <a href="mailto:yanio.dev@gmail.com"><strong>yanio.dev@gmail.com</strong></a></p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-top">
+      <div><strong>CVE Tracker</strong> · <code>com.cvetracker.yanio</code></div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="support.html">Project Info</a>
+        <a href="https://play.google.com/store/apps/details?id=com.cvetracker.yanio" target="_blank" rel="noopener noreferrer">Google Play</a>
+        <a href="mailto:yanio.dev@gmail.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

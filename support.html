@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Info &amp; Support — CVE Tracker</title>
+  <meta name="description" content="About CVE Tracker, how to report bugs or request feeds, and ways to support ongoing independent development." />
+  <meta name="theme-color" content="#0A5C75" />
+  <link rel="icon" type="image/png" href="assets/app-icon-512x512.png" />
+
+  <style>
+    :root {
+      --bg: #081118;
+      --bg-elevated: #0e1923;
+      --bg-card: #111f2b;
+      --border: rgba(108, 211, 245, 0.16);
+      --border-strong: rgba(108, 211, 245, 0.36);
+      --text: #e8f1f6;
+      --text-muted: #99b2c2;
+      --accent: #6cd3f5;
+      --accent-ink: #032633;
+      --radius-lg: 20px;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f8fb;
+        --bg-elevated: #eaf1f6;
+        --bg-card: #ffffff;
+        --border: rgba(10, 92, 117, 0.14);
+        --border-strong: rgba(10, 92, 117, 0.32);
+        --text: #101b24;
+        --text-muted: #4b6170;
+        --accent: #0a5c75;
+        --accent-ink: #ffffff;
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 0.15em 0.4em;
+      border-radius: 6px;
+      background: var(--bg-elevated);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* Navigation */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 68px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 1.12rem;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+    }
+    .brand:hover { text-decoration: none; }
+    .brand img {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      font-weight: 600;
+    }
+    .nav-links a:hover,
+    .nav-links a[aria-current="page"] {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .nav-cta {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--accent-ink) !important;
+      font-weight: 700 !important;
+    }
+
+    /* Content */
+    .wrap {
+      max-width: 820px;
+      margin: 42px auto 64px;
+      padding: 0 22px;
+      display: grid;
+      gap: 20px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+    }
+    .hero-row {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 16px;
+    }
+    .hero-row img {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      flex-shrink: 0;
+    }
+    h1 {
+      font-size: clamp(1.55rem, 3vw, 2.05rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-top: 2px;
+    }
+    h2 {
+      font-size: 1.14rem;
+      font-weight: 750;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    p {
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+    p strong { color: var(--text); }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      text-decoration: none;
+      transition: transform 0.14s ease, border-color 0.14s ease;
+    }
+    .btn:hover { transform: translateY(-1px); text-decoration: none; }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+    .btn-secondary {
+      background: var(--bg-elevated);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+    }
+    .btn-secondary:hover { border-color: var(--accent); }
+
+    .list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+    .bullet {
+      color: var(--accent);
+      font-weight: 900;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0 48px;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .footer-links a { color: var(--text); font-weight: 600; }
+
+    @media (max-width: 720px) {
+      .card { padding: 24px 20px; }
+      .nav-links a:not(.nav-cta) { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/app-icon-512x512.png" alt="CVE Tracker icon" />
+        <span>CVE Tracker</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#screenshots">Screenshots</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="support.html" aria-current="page">Project Info</a>
+        <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.cvetracker.yanio" target="_blank" rel="noopener noreferrer">Google Play</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="hero-row">
+        <img src="assets/app-icon-512x512.png" alt="CVE Tracker app icon" />
+        <div>
+          <h1>About CVE Tracker</h1>
+          <div class="subtitle">Independently built &amp; maintained · Free, ad-free &amp; privacy-first</div>
+        </div>
+      </div>
+      <p>
+        <strong>CVE Tracker</strong> is independently built and maintained in spare time to help security engineers,
+        sysadmins, and healthcare IT teams stay on top of CISA KEV, UK NCSC, NHS Digital Cyber Alerts,
+        CISA ICS Medical (ICSMA), and custom RSS/Atom vulnerability advisories directly from Android.
+      </p>
+      <p>
+        There are no accounts, no ads, no analytics, and no paywalls — everything runs locally on your device.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.cvetracker.yanio" target="_blank" rel="noopener noreferrer">View on Google Play</a>
+        <a class="btn btn-secondary" href="index.html">App Overview &amp; Screenshots</a>
+        <a class="btn btn-secondary" href="privacy-policy.html">Privacy Policy</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Feedback, Bug Reports &amp; Feed Suggestions</h2>
+      <p>
+        Spotted a parsing issue with a specific advisory feed, want to suggest a new official preset, or have a feature idea?
+        Get in touch by email and include your app version (from <strong>Settings → About CVE Tracker</strong>) and the feed URL if relevant.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-secondary" href="mailto:yanio.dev@gmail.com?subject=CVE%20Tracker%20Feedback">Email yanio.dev@gmail.com</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Supporting Ongoing Development</h2>
+      <p>
+        CVE Tracker is free to use. Ways you can help keep the project going:
+      </p>
+      <ul class="list">
+        <li><span class="bullet">★</span><span>Leave an honest review on <a href="https://play.google.com/store/apps/details?id=com.cvetracker.yanio" target="_blank" rel="noopener noreferrer">Google Play</a> to help other practitioners find the app.</span></li>
+        <li><span class="bullet">✦</span><span>Share feedback or report broken feeds via <a href="mailto:yanio.dev@gmail.com">yanio.dev@gmail.com</a>.</span></li>
+      </ul>
+      <!-- Optional: add your GitHub Sponsors / Ko-fi / Buy Me a Coffee button here if desired -->
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-top">
+      <div><strong>CVE Tracker</strong> · <code>com.cvetracker.yanio</code></div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.cvetracker.yanio" target="_blank" rel="noopener noreferrer">Google Play</a>
+        <a href="mailto:yanio.dev@gmail.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
